@@ -1,32 +1,21 @@
-# Merhaba, ben Kerim Açıkgöz 👋
+# Hi, I'm Kerim Açıkgöz 👋
 
-13 Temmuz 2006 tarihinde Aksaray’da doğdum. Şu anda Sakarya Üniversitesi’nde **Bilişim Sistemleri Mühendisliği** öğrencisiyim.
+I study **Information Systems Engineering at Sakarya University**. I was born in Aksaray, Türkiye, on July 13, 2006.
 
-Kariyerimi ağırlıklı olarak **yazılım geliştirme** alanında şekillendirmek istiyorum. Bunun yanında işletme, girişimcilik, ürün geliştirme ve dijital dönüşüm taraflarına da ilgi duyuyorum. Çünkü iyi bir mühendisliğin yalnızca kod yazmaktan değil; problemi anlamaktan, doğru çözümü tasarlamaktan ve bunu sürdürülebilir bir ürüne dönüştürmekten geçtiğine inanıyorum.
+I'm interested in how software becomes a product people can rely on. That curiosity draws me to software development, entrepreneurship, product design and digital transformation.
 
-## 🚀 Hakkımda
+## What I'm working on
 
-Anlık olarak 4 farklı web sitesi projesi geliştiriyorum. Müşterilerim için hazırladığım bazı projeleri şu anda GitHub üzerinde private olarak saklıyorum. Bu projeler yayına alındığında bağlantılarını profilimde paylaşacağım.
+I'm building four websites. Some are private client projects, and I'll share links as they go live. I've also taken part in two hackathons, where I learned to narrow down an idea with a team and build a working demo under a tight deadline.
 
-Ayrıca bugüne kadar 2 farklı hackathona katıldım. Bu süreçler bana takım çalışması, hızlı problem çözme, ürün fikri geliştirme ve sınırlı sürede çalışan çözümler ortaya koyma konusunda önemli deneyimler kazandırdı.
+## Projects to explore
 
+- [FraudGuard](https://github.com/Kerimackgzz/fraud-detection-api) shows how a set of rules can explain a transaction risk score.
+- [FinTech Hackathon 2026](https://github.com/Kerimackgzz/fintech-hackathon-2026) turns sample company data into financial reports and presentations.
+- [Hand Tracker Heart](https://github.com/Kerimackgzz/handTrackerHeart) turns a webcam gesture into animated hearts.
 
-## 🎯 Hedefim
+## Where I'm headed
 
-Kendimi hem teknik hem de vizyon açısından geliştiren, yapay zeka çağında üretken, araştıran ve problem çözebilen bir mühendis adayı olmak istiyorum.
-FinTech alanına özel bir ilgim var fakat yazılımın birçok alanını sevdiğim için şu anda kendimi farklı projelerle deniyor ve hangi alanda daha güçlü ilerleyebileceğimi keşfetmeye çalışıyorum.
-Yapay zeka çağında yapay zekanın oluşturduğu alanlarda uzmanlaşmak istiyorum.
-Başarılı bir natural vücut geliştirme sporcusu olmak istiyorum .
+Fintech is a particular interest of mine. I'm also exploring new roles in applied AI and trying different kinds of software projects to find where I can contribute most. I'll use this profile to share what I build and what I learn along the way.
 
-
-
-
-## 📌 GitHub’da Neler Paylaşıyorum?
-
-Bu profilde zamanla;
-
--yaptığım ürünleri uğraştığım çabaları
-
-paylaşacağım.
-
-Amacım yalnızca kod yazmak değil; gerçek problemlere çözüm üreten, geliştirilebilir ve kullanıcı odaklı projeler ortaya koymak yani kısacası çağdaş bir mühendis olmak istiyorum.
+Outside of software, I'm working toward my goal of competing as a natural bodybuilder.
